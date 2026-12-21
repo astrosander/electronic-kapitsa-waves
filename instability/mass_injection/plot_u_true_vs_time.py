@@ -4,7 +4,7 @@ import os
 import sys
 
 # Add the mass injection directory to the path
-sys.path.append('mass injection')
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from plot_from_data import load_data
 
 def plot_u_true_vs_time(filename):
@@ -172,7 +172,7 @@ def plot_u_true_vs_time(filename):
 
 def main():
     """Example usage of plot_u_true_vs_time"""
-    filename = "mass injection/multiple_u_d/out_drift_ud2.0250/data_m01_ud2.025.npz"
+    filename = "multiple_u_d/out_drift_ud2.0250/data_m01_ud2.025.npz"
     print(f"Analyzing file: {filename}")
     
     try:

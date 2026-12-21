@@ -1106,7 +1106,7 @@ def plot_delta_n_vs_ud(base_dirs, labels=None, outdir="multiple_u_d"):
     # Add n vs x profile window for u_d = 7.8
     try:
         # Load the specific data file
-        profile_data_path = "../dn vs u_d/multiple_u_d/out_drift_ud7.8000/data_m01_ud7.799999999999999.npz"
+        profile_data_path = "../dn_vs_ud/multiple_u_d/out_drift_ud7.8000/data_m01_ud7.799999999999999.npz"
         if os.path.exists(profile_data_path):
             profile_data = load_data(profile_data_path)
             

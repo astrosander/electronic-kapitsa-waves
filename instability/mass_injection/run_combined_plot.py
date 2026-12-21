@@ -9,7 +9,7 @@ if __name__ == "__main__":
         # "multiple_u_d/delta n=delta p=0.03(cos3x+cos5x+cos8x+cos13x)",
         # "multiple_u_d/delta n=delta p=0.05(cos3x+cos5x+cos8x+cos13x)",
         # "multiple_u_d/quadratic;delta n=delta p=0.05(cos3x+cos5x+cos8x+cos13x)",
-        # "../dn vs u_d/multiple_u_d/",
+        # "../dn_vs_ud/multiple_u_d/",
         # "multiple_u_d/delta n=delta p=0.03(cos3x+cos5x+cos8x+cos13x); lin u_d2",
         # "multiple_u_d/Nt=20000;rtol = 1e-9;atol = 1e-14",
         # "multiple_u_d/Nx=812;n_save=200;rtol = 1e-3;atol = 1e-7",

@@ -18,3 +18,9 @@ spacetime_n_lab_*.png
 *.nbc
 *.nbi
 *.pkl
+
+# raw output of running_waves_vs_shocks (summaries are tracked)
+running_waves_vs_shocks/**/runs/
+running_waves_vs_shocks/**/locks/
+running_waves_vs_shocks/**/logs/
+running_waves_vs_shocks/**/*.log

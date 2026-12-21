@@ -2,7 +2,7 @@
 Model, linear theory and long-time solver for testing the notes
 "Running Waves and Shocks in Dirac Fluids" (P. Liong) against arXiv:2512.16571.
 
-Equations are the ones integrated by `dn vs u_d/main.py` (Eq. 27 of the SI, m = e = 1):
+Equations are the ones integrated by `instability/dn_vs_ud/main.py` (Eq. 27 of the SI, m = e = 1):
     dn/dt = -dp/dx + Dn d2n/dx2
     dp/dt = -gamma(n) p - d/dx(U n^2/2 + p^2/n) + n E + Dp d2p/dx2
     gamma(n) = gamma0 exp(-n/w),   E = gamma(nbar) u_d   (main.py "field" mode)

@@ -1,5 +1,5 @@
 """
-Cross-check of the ETDRK4 solver (model.py) against the repo's BDF solver `dn vs u_d/main.py`:
+Cross-check of the ETDRK4 solver (model.py) against the repo's BDF solver `instability/dn_vs_ud/main.py`:
   1) the full right-hand sides agree to round-off for the same (n, p);
   2) trajectories from the same initial state agree (BDF, rtol=1e-4 as in main.py).
 """
@@ -8,7 +8,7 @@ import numpy as np
 from scipy.integrate import solve_ivp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "dn vs u_d"))
+sys.path.insert(0, os.path.join(HERE, "..", "instability", "dn_vs_ud"))
 sys.path.insert(0, HERE)
 import main as M                      # noqa: E402  (repo solver)
 from model import Model, Run, Solver  # noqa: E402

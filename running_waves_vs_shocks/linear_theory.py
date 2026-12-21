@@ -5,7 +5,7 @@ Linear-theory part of the check of the notes "Running Waves and Shocks in Dirac 
   - Q~(n) = Q(n, v2(n)) and the critical density n*,
   - analytic phase diagram in the (n0, u_d) plane,
   - n* versus Dp/Dn (n* exists only for Dn > Dp; Dn = Dp has no type I at all).
-Parameters are those of `dn vs u_d/main.py`: U = 1, gamma0 = 2.5, w = 5, Dn = 0.5, Dp = 0.1.
+Parameters are those of `instability/dn_vs_ud/main.py`: U = 1, gamma0 = 2.5, w = 5, Dn = 0.5, Dp = 0.1.
 """
 import os
 import numpy as np

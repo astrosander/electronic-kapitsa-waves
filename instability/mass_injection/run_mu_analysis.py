@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
 Simple runner script for the mu time-averaged analysis.
-This script can be run from the project root directory.
+This script can be run from any directory.
 """
 
 import sys
 import os
 
 # Add the mass injection directory to the path
-sys.path.append(os.path.join(os.path.dirname(__file__), 'mass injection'))
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.append(HERE)
 
 # Change to the mass injection directory
-os.chdir(os.path.join(os.path.dirname(__file__), 'mass injection'))
+os.chdir(HERE)
 
 # Now import and run the analysis
 exec(open('plot_mu_time_averaged.py').read())
