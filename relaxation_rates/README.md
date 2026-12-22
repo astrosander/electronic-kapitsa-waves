@@ -6,6 +6,7 @@
 | `earlier_versions/` | Previous implementations: nonlinear-mesh integrals (top level), first lattice version (`collision_integral_direct/`), eigenfunction studies (`new_m/`) |
 | `current_relaxation_vs_density/` | `Gamma(n).py` -> `GammaJ_vs_n_BLG_PRB` |
 | `eta_function_critical_velocity/` | `fig4.py` -> `fig4` |
+| `notes/` | Description of the numerical method and of the density scale: `restoring_density_scale_v2.pdf`, its source `restoring_density_scale_v2_rebuilt.tex` (reconstructed from the PDF and the earlier draft), and the draft `numerical_procedure_with_dilute_section.tex` |
 
 ## `brute_force/` pipeline
 
